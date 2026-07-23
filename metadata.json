@@ -1,0 +1,6 @@
+{
+  "name": "OLAPLEX - Perawatan Rambut Premium",
+  "description": "Landing page edukatif dan luxurious untuk OLAPLEX Indonesia dengan Bond Building Technology, Before & After slider, galeri hasil, dan konsultasi masalah rambut.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
